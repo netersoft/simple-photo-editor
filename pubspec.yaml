@@ -40,14 +40,14 @@ dependencies:
   slang: ^4.19.4
   slang_flutter: ^4.18.0
   injectable: ^3.0.0
-  marionette_flutter: ^1.0.0
+  marionette_flutter: ^1.1.0
   json_annotation: any
   filmkit: ^0.8.0
   image_picker: ^1.2.4
   photo_manager: ^3.12.0
   exif: ^3.3.0
   in_app_review: ^2.0.12
-  path_provider: ^2.1.6
+  path_provider: ^2.1.7
   flutter_colorpicker: ^1.1.0
   flutter_widget_from_html_core: ^0.18.0
   material_ui: ^1.14.0
@@ -64,7 +64,7 @@ dev_dependencies:
   riverpod_lint: ^3.1.4
   injectable_generator: ^3.1.4
   go_router_builder: ^4.5.5
-  marionette_mcp: ^1.0.0
+  marionette_mcp: ^1.1.0
 
 ####################################################################################################
 
